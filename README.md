@@ -1,5 +1,5 @@
 # Arcworld
 
-Playtest field manual for **Arcworld**, a 2–4 player strategy board game.
+**Arcworld**, a 2–4 player strategy board game, playable in the browser. The rules are in the game (Rulebook on the menu).
 
-Live: https://abandoned-digital.github.io/Arcworld/
+Play: https://abandoned-digital.github.io/Arcworld/
